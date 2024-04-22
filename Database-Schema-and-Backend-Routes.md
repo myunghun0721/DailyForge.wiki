@@ -44,13 +44,13 @@
   * Creates new dailies
 
 `GET /api/parties/:id`
-  * Return the information for one party
+  * Return the information to one party
 
 `PUT /api/parties/:id`
   * Edits the information for one party
 
 `DELETE /api/parties/:id`
-  * Deletes a parties
+  * Deletes a party
 
 ### Monsters
 `GET /api/monsters`
@@ -66,4 +66,4 @@
   * Edits the information for one monster
 
 `DELETE /api/parties/:id`
-  * Deletes a monsters
+  * Deletes a monster
