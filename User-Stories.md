@@ -72,7 +72,28 @@
   * When I'm on the /avatar page:
     * I can click "Delete" to permanently delete a daily I have posted
 ***
-# 3. Monster
+# 3. Party
+## Create a party
+* As a logged-in user, I want to be able to create a new party.
+  * When I'm on the /partypage:
+    * I can create a new party
+
+## Viewing party
+* As a logged-in user, I want to be able to view a list of party
+  * When I'm on the /party page:
+    * I can view all of the party
+
+## Updating party
+* As a logged-in user, I want to be able to edit my party by clicking an edit button
+  * When I'm on the /party/edit page:
+    * I can edit my party
+
+## Deleting party
+* As a logged-in user, I want to be able to delete my monster by clicking a delete button
+  * When I'm on the /party page:
+    * I can click "Delete" to permanently delete a party I have posted
+
+# 4. Monster
 ## Create a monster
 * As a logged-in user, I want to be able to create a new monster.
   * When I'm on the /master page:
