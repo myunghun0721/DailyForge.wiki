@@ -14,9 +14,9 @@
 ## Event
 * Logged-in user can start raid (fight with monster)
 
-#Bonus Features
-## Chat
+## Bonus Features
+# Chat
 * Logged-in user (party) can chat with the party members
 
-## Shop Search
+# Shop Search
 * Logged-in/out users can search gears
