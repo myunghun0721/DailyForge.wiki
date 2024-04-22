@@ -49,5 +49,46 @@
 ## Deleting Avatar
 * As a logged-in user, I want to be able to delete my avatar by clicking a delete button
   * When I'm on the /avatar page:
-    * I can view all of the avatars
+    * I can click "Delete" to permanently delete a avatar I have posted
 ***
+# 2. Daily
+## Create a daily
+* As a logged-in user, I want to be able to create a new daily.
+  * When I'm on the /daily page:
+    * I can create a new daily
+
+## Viewing daily
+* As a logged-in user, I want to be able to view a list of dailies
+  * When I'm on the /daily page:
+    * I can view all of the dailies
+
+## Updating daily
+* As a logged-in user, I want to be able to edit my daily by clicking an edit button
+  * When I'm on the /daily/edit page:
+    * I can edit my daily
+
+## Deleting daily
+* As a logged-in user, I want to be able to delete my avatar by clicking a delete button
+  * When I'm on the /avatar page:
+    * I can click "Delete" to permanently delete a daily I have posted
+***
+# 3. Monster
+## Create a monster
+* As a logged-in user, I want to be able to create a new monster.
+  * When I'm on the /master page:
+    * I can create a new monster
+
+## Viewing monster
+* As a logged-in user, I want to be able to view a list of monster
+  * When I'm on the /master page:
+    * I can view all of the monsters
+
+## Updating monster
+* As a logged-in user, I want to be able to edit my monster by clicking an edit button
+  * When I'm on the /monster/edit page:
+    * I can edit my monster
+
+## Deleting monster
+* As a logged-in user, I want to be able to delete my monster by clicking a delete button
+  * When I'm on the /monster page:
+    * I can click "Delete" to permanently delete a monster I have posted
