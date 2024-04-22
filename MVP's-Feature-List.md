@@ -14,7 +14,7 @@
 ## Event
 * Logged-in user can start raid (fight with monster)
 
-##Bonus Features
+#Bonus Features
 ## Chat
 * Logged-in user (party) can chat with the party members
 
