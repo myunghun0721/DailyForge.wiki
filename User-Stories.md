@@ -27,3 +27,27 @@
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
   * When I'm on either the /signup or /login pages:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
+
+
+***
+# 1. Avatar
+## Create an avatar
+* As a logged-in user, I want to be able to create a new avatar.
+  * When I'm on the /avatar/new page:
+    * I can create a new avatar
+
+## Viewing Avatars
+* As a logged-in/out user, I want to be able to view a lists of avatars
+  * When I'm on the /avatar page:
+    * I can view all of the avatars
+
+## Updating Avatar
+* As a logged-in user, I want to be able to edit my avatar by clicking an edit button
+  * When I'm on the /avatar/edit page:
+    * I can edit my avatar
+
+## Deleting Avatar
+* As a logged-in user, I want to be able to delete my avatar by clicking a delete button
+  * When I'm on the /avatar page:
+    * I can view all of the avatars
+***
