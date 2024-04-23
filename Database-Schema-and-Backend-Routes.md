@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema
-![image](https://github.com/myunghun0721/treasure-hunt/assets/46683500/ab3961b4-a075-4b2a-91c0-a5d85bded4c6)
+![image](https://github.com/myunghun0721/habitica/assets/46683500/2b883f50-d107-40d6-9483-e80bb650978b)
 
 ## Backend Routes
 ### Avatars
