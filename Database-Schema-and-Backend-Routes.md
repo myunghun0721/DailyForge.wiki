@@ -5,14 +5,11 @@
 
 ## Backend Routes
 ### Avatars
-`GET /api/avatars`
-  * Return the information for all avatars
+`GET /api/avatar`
+  * Return the information for the avatar
 
 `POST /api/avatars/new`
   * Creates a new avatar
-
-`GET /api/avatars/:id`
-  * Return the information for one avatar
 
 `PUT /api/avatars/:id`
   * Edits the information for one avatar
