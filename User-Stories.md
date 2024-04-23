@@ -37,9 +37,9 @@
     * I can create a new avatar
 
 ## Viewing Avatars
-* As a logged-in/out user, I want to be able to view a lists of avatars
-  * When I'm on the /avatar page:
-    * I can view all of the avatars
+* As a logged-in/out user, I want to be able to view the avatar
+  * When I'm on the /homepage:
+    * I can view the avatar
 
 ## Updating Avatar
 * As a logged-in user, I want to be able to edit my avatar by clicking an edit button
