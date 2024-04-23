@@ -1,7 +1,7 @@
 # Database Schema and Backend Routes
 
 ## Database Schema
-![image](https://github.com/myunghun0721/habitica/assets/46683500/2b883f50-d107-40d6-9483-e80bb650978b)
+![image](https://github.com/myunghun0721/habitica/assets/46683500/55821cf3-65ad-4102-861e-39460f794868)
 
 ## Backend Routes
 ### Avatars
