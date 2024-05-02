@@ -1,9 +1,8 @@
 ## Avatar
-* Logged-in users can create, view, edit, and delete their avatars.
-* Logged-out users can view avatars.
+* Logged-in users can create, view, edit, and delete their avatar.
 
 ## Daily
-* Logged-in users can create, view, edit and delete their daily.
+* Logged-in users can create, view, edit and delete their dailies.
 
 ## Party
 * Logged-in users can create, view, edit, and delete party
@@ -19,4 +18,4 @@
 * Logged-in user (party) can chat with the party members
 
 ## Shop Search
-* Logged-in/out users can search gears
+* Logged-in users can search gears
